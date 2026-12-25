@@ -101,7 +101,7 @@ const parse = (text, reviver) => {
   // initialize an output object
   const output = {}
 
-  // for each entry in the flatteneed object, unflatten the
+  // for each entry in the flattened object, unflatten the
   // response
   Object.entries(data).forEach(([key, value]) => {
     // split the key on every dot

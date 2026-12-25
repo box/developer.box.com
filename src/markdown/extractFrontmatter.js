@@ -101,7 +101,7 @@ const parentId = (path, isIndex) => {
   return glob.sync(`${dirname}/*.md`).filter(checkIsIndex).filter(not(path)).map(id)[0] || ''
 }
 
-// Gets the parent guides for this guide
+// Gets the next page for this guide
 const nextPageId = (path, previousRank) => {
   let dirname = _path.dirname(path)
   
@@ -120,7 +120,7 @@ const nextPageId = (path, previousRank) => {
     return id(page.filename)
 }
 
-// Gets the parent guides for this guide
+// Gets the previous page for this guide
 const previousPageId = (path, nextRank) => {
   let dirname = _path.dirname(path)
   

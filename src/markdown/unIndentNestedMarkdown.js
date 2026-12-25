@@ -94,7 +94,7 @@ const findBulletLists = (contents) => {
       lastPadding = padDepth(line)
       lastHasBullet = false
     }
-    // if the previous line didnt have a bullet, yet this is a list, check if
+    // if the previous line didn't have a bullet, yet this is a list, check if
     // the indent matches or is inside code block
     else if (!lastHasBullet && currentList.length && (padDepth(line) === lastPadding || isInsideCodeBlock)) {
       currentList.push( line)
